@@ -478,6 +478,18 @@ Commentary:
 ## Blessings for Obedience
 ## Punishment for Disobedience
 
+26:14: **But if you will not listen to me**. First stage. The reverse side of the blessings in vv. 4-7 is set out as punishment. (ESV)
+
+26:18: **And if in spite of this you will not listen to me**. Second stage. If the people continue to walk in disobedience, the Lord will target their pride and power by stopping the rain. (ESV)
+
+26:18: **sevenfold**. Rather than "seven times," it means "fully" or "completely." (ESV)
+
+26:34: **Тогда удовлетворит себя земля за субботы свои во все дни запустения своего**. Глубокая и горькая ирония: народ не сохранял закона Божья о субботнем годе, и вот теперь, за время пребывания его в плену врагов, земля Палестины, уже без участия доброй воли Израиля, отпразднует субботние годы. (Лопухин А.П.)
+
+26:34: **Тогда удовлетворит себя земля за субботы свои во все дни запустения своего**. По иудейской традиции (ср. блаж. Феодорита, вопр. 37), 70 лет плена были точною заменою отпущенных без празднования 70 субботних годов со времени Саула (за 490 лет до плена). (Лопухин А.П.)
+
+26:41: **uncircumcized heart**. This means that although the Israelites are circumcised in the flesh, their hearts are actually like the hearts of the pagan peoples. (ESV)
+
 # 27
 ## Laws About Vows
 ⚠️ Глава пропущена
