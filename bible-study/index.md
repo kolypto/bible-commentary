@@ -5,6 +5,7 @@
 [Бытия](OT/Genesis.md)
 [Исход](OT/Exodus.md)
 [Левит](OT/Leviticus.md)
+[Числа](OT/Numbers.md)
 
 <style>
 /* remove paragraph indentation */

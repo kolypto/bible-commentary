@@ -16,7 +16,32 @@ Commentary:
 
 # 1
 
+1:1: **в пустыне**. Название "числа" исходит из греческой традиции по содержанию первой главы. В еврейской традиции эта книга называется "в пустыне" — и оно лучше описывает содержание этой книги. (MacArthur)
+
 ## A Census of Israel’s Warriors
+
+1:2: **исчислите .. всех мужеского пола .. от двадцати лет и выше, всех годных для войны у Израиля**. Являясь средством приведения в известность количественного состава еврейской армии и количества плательщиков подушной подати в пользу скинии (Исх 30:11–16), перепись имела в то же время в виду и наглядное подтверждение божественных обетований патриархам о великом размножении их потомства. (Лопухин А.П.)
+
+1:3: **от двадцати лет и выше**. Эти двадцатилетние юноши предваряли образ нового народа, когда вступили в землю обетования и, как было сказано, не уклонились ни вправо, ни влево. Двадцатилетний возраст не должен сравниваться с невинностью младенцев, но, если не ошибаюсь, это число отражает нечто таинственное. (Блж. Августин)
+
+1:3: **go to war**. The purpose of this census was to form a roster of fighting men — in preparation to the invasion of the land promised to Abraham. (ESV)
+
+1:4: **c вами должны быть из каждого колена по одному человеку, который в роде своем есть главный**. Совместно с Моисеем, Аароном, левитами (Исх 38:21) в производстве переписи должны были принять участие и главы колен, — как для того, чтобы обеспечить этим наибольшую правильность составления списков, так и для того, чтобы поддержать в глазах народа авторитет избранных им мужей. (Лопухин А.П.)
+
+1:17–46: **Reuben, Simeon, Gad, Judah, Issachar, Zebulun, Joseph (Ephraim, Manasseh), Manasseh, Benjamin, Dan, Asher, Naphtali**. The tribal order follows the pattern of Jacob’s wives: first, the sons of Leah; second, the sons of Rachel; and third, the sons of the maids, except Gad (born of Leah’s maid), who replaced Levi in the third-born position. (ESV)
+
+1:26: **Judah**. Judah is the largest tribe. (ESV)
+
+1:45-46: **every man able to go to war .. 603550**. This number allows for a total population of over 2 million Israelites. Since the number seems too high for the wilderness conditions and relatively few firstborn sons (Num 3:43: "all the firstborn males .. were 22,273"), other interpretations suggest that "thousand" may mean "a clan". The chapter would then read "598 clans" with only 5500 individuals. Thus, the literal reading must be retained. (MacArthur)
+
+1:46: **603550**. The only conclusion is that God took care of over two million people in the wilderness during the period of forty years (cf. Deut. 8:3, 4). Tampering with the number is tampering with God’s purpose for these numbers—to show His power in behalf of Israel. (MacArhur)
+
+1:46: **all those listed were 603,550**. When women, children, and men under 20 and over 60 are included, the total population would probably have been about 2 million. This remarkable fulfillment of the promises should have given the people every confidence that the invasion of Canaan would succeed. (ESV)
+
+1:53: **no wrath**. The purpose of setting the Levites apart and arranging them around the tabernacle was to keep the wrath of the Lord from consuming Israel. (MacArthur)
+
+1:53: **и будут левиты стоять на страже у скинии откровения**. В том числе для того, чтобы следить за облаком: чтобы как скоро оно сдвинется, двигались вместе с ним и Евреи. (Прп. Ефрем Сирин)
+
 ## Levites Exempted
 
 # 2
