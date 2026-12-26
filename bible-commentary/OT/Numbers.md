@@ -63,6 +63,13 @@ Commentary:
 
 ## The Sons of Aaron
 ## Duties of the Levites
+
+39: **двадцать две тысячи**. В роде Гирсона — 7 500 чел.
+Кафа — 8 600 чел.
+Мерари — 6 200 чел.
+Итого — 22 300 чел.
+(Лопухин А.П.)
+
 ## Redemption of the Firstborn
 
 # 4
